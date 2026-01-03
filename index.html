@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VogueStyle | Premium Fashion Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-info">
+                    <span><i class="fas fa-truck"></i> Free Shipping on orders over $50</span>
+                    <span><i class="fas fa-shield-alt"></i> Secure Payment</span>
+                    <span><i class="fas fa-headset"></i> 24/7 Support</span>
+                </div>
+                <div class="top-links">
+                    <a href="#">Track Order</a>
+                    <a href="#">Store Locator</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-left">
+                    <button class="menu-btn"><i class="fas fa-bars"></i> Categories</button>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for products, brands...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+                
+                <a href="#" class="logo">VOGUE<span>STYLE</span></a>
+                
+                <div class="nav-right">
+                    <a href="#" class="nav-icon"><i class="far fa-user"></i></a>
+                    <a href="#" class="nav-icon"><i class="far fa-heart"></i><span class="badge">3</span></a>
+                    <a href="#" class="nav-icon cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">2</span>
+                        <div class="cart-preview">
+                            <h4>Your Cart</h4>
+                            <div class="cart-item">
+                                <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Product">
+                                <div class="cart-item-info">
+                                    <h5>Classic White Shirt</h5>
+                                    <p>Size: M | Qty: 1</p>
+                                    <span>$45.99</span>
+                                </div>
+                            </div>
+                            <div class="cart-total">
+                                <span>Total: $85.98</span>
+                                <button class="view-cart-btn">View Cart</button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </nav>
+        
+        <div class="category-nav">
+            <div class="container">
+                <a href="#" class="active">New Arrivals</a>
+                <a href="#">Women</a>
+                <a href="#">Men</a>
+                <a href="#">Kids</a>
+                <a href="#">Shoes</a>
+                <a href="#">Bags</a>
+                <a href="#">Accessories</a>
+                <a href="#">Beauty</a>
+                <a href="#">Sale</a>
+                <a href="#" class="sale-tag">UP TO 70% OFF</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-slide active">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>SUMMER<br>COLLECTION 2026</h1>
+                        <p>Discover the latest trends in fashion with our exclusive summer collection</p>
+                        <a href="#" class="hero-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-indicators">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $50</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-award"></i>
+                    <h3>Quality Guarantee</h3>
+                    <p>Premium quality products</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="new-arrivals">
+            <div class="container">
+                <div class="section-header">
+                    <h2>New Arrivals</h2>
+                    <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-badge new">NEW</div>
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product">
+                            <div class="product-overlay">
+                                <button class="quick-view"><i class="far fa-eye"></i></button>
+                                <button class="add-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Women's Dress</span>
+                            <h3 class="product-title">Floral Summer Dress</h3>
+                            <div class="product-price">
+                                <span class="current-price">$59.99</span>
+                                <span class="old-price">$79.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(4.5)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-badge sale">SALE</div>
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product">
+                            <div class="product-overlay">
+                                <button class="quick-view"><i class="far fa-eye"></i></button>
+                                <button class="add-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Men's Shirt</span>
+                            <h3 class="product-title">Casual Linen Shirt</h3>
+                            <div class="product-price">
+                                <span class="current-price">$45.99</span>
+                                <span class="old-price">$65.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(4.0)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-badge hot">HOT</div>
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product">
+                            <div class="product-overlay">
+                                <button class="quick-view"><i class="far fa-eye"></i></button>
+                                <button class="add-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sneakers</span>
+                            <h3 class="product-title">Urban Street Sneakers</h3>
+                            <div class="product-price">
+                                <span class="current-price">$89.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product">
+                            <div class="product-overlay">
+                                <button class="quick-view"><i class="far fa-eye"></i></button>
+                                <button class="add-wishlist"><i class="far fa-heart"></i></button>
+                                <button class="add-cart"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Handbag</span>
+                            <h3 class="product-title">Leather Tote Bag</h3>
+                            <div class="product-price">
+                                <span class="current-price">$129.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(4.5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner-section">
+            <div class="container">
+                <div class="banner-row">
+                    <div class="banner-card large">
+                        <div class="banner-content">
+                            <h3>Winter Collection</h3>
+                            <p>Get ready for the cold season</p>
+                            <a href="#" class="banner-btn">Shop Now</a>
+                        </div>
+                    </div>
+                    <div class="banner-card">
+                        <div class="banner-content">
+                            <h4>Accessories</h4>
+                            <p>Complete your look</p>
+                            <a href="#" class="banner-btn">Explore</a>
+                        </div>
+                    </div>
+                    <div class="banner-card">
+                        <div class="banner-content">
+                            <h4>Men's Fashion</h4>
+                            <p>Trendy outfits</p>
+                            <a href="#" class="banner-btn">Discover</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trending">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Trending Now</h2>
+                    <div class="trending-tabs">
+                        <button class="tab-btn active">All</button>
+                        <button class="tab-btn">Women</button>
+                        <button class="tab-btn">Men</button>
+                        <button class="tab-btn">Accessories</button>
+                    </div>
+                </div>
+                
+                <div class="trending-products">
+                    <div class="trending-item">
+                        <div class="trending-img">
+                            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <span class="trending-cat">Jackets</span>
+                            <h3>Bomber Jacket</h3>
+                            <div class="trending-price">$79.99</div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-img">
+                            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <span class="trending-cat">Jeans</span>
+                            <h3>Slim Fit Jeans</h3>
+                            <div class="trending-price">$49.99</div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-img">
+                            <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <span class="trending-cat">Watches</span>
+                            <h3>Luxury Watch</h3>
+                            <div class="trending-price">$199.99</div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-img">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <span class="trending-cat">Shoes</span>
+                            <h3>Running Shoes</h3>
+                            <div class="trending-price">$89.99</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Stay in Style</h2>
+                    <p>Subscribe to our newsletter and get 15% off your first order</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                    <p class="small-text">By subscribing, you agree to our Privacy Policy</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>VOGUE<span>STYLE</span></h3>
+                    <p>Premium fashion destination offering the latest trends in clothing, accessories, and footwear for everyone.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Kids</a></li>
+                        <li><a href="#">Shoes</a></li>
+                        <li><a href="#">Bags</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, NYC</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@voguestyle.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+                <p>&copy; 2026 VogueStyle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="quick-view-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Product">
+                </div>
+                <div class="modal-info">
+                    <h2>Floral Summer Dress</h2>
+                    <div class="modal-price">$59.99 <span>$79.99</span></div>
+                    <div class="modal-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.5 (128 reviews)</span>
+                    </div>
+                    <p class="modal-desc">Beautiful floral summer dress made from breathable cotton fabric. Perfect for beach days, picnics, or casual outings. Available in multiple colors and sizes.</p>
+                    
+                    <div class="modal-options">
+                        <div class="option">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <span class="color-option active" style="background-color: #ff6b8b;"></span>
+                                <span class="color-option" style="background-color: #6b8bff;"></span>
+                                <span class="color-option" style="background-color: #6bff8b;"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="option">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                <span class="size-option">XS</span>
+                                <span class="size-option active">S</span>
+                                <span class="size-option">M</span>
+                                <span class="size-option">L</span>
+                                <span class="size-option">XL</span>
+                            </div>
+                        </div>
+                        
+                        <div class="option">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn">-</button>
+                                <span class="qty-value">1</span>
+                                <button class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                        <button class="buy-now-btn">Buy Now</button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
